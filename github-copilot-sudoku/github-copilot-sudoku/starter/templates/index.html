@@ -1,0 +1,5 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Sudoku</title><link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}"></head>
+<body><header><h1>Sudoku</h1><button id="theme" aria-label="Toggle color theme">☀️</button></header>
+<main><section class="game"><aside><label>Difficulty<select id="difficulty"><option>Easy</option><option selected>Medium</option><option>Hard</option></select></label><button id="new">New Game</button></aside><div><div id="board" class="board" role="grid" aria-label="Sudoku board"></div><p class="timer">Time: <span id="timer">0:00</span></p><p id="status" class="status" aria-live="polite"></p></div><aside><button id="check">Check</button><button id="hint" class="hint">Hint</button></aside></section>
+<section><h2>Top 10 Fastest Times</h2><div class="table-wrap"><table><thead><tr><th>Rank</th><th>Name</th><th>Time</th><th>Level</th><th>Hints</th></tr></thead><tbody id="scores"></tbody></table></div></section></main>
+<script src="{{ url_for('static', filename='app.js') }}"></script></body></html>
